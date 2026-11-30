@@ -316,3 +316,9 @@ footer .socialmedia img {
     height: 30px;
     display: block;
 }
+
+.map-box iframe {
+    width: 100%;
+    height: 360px;
+    border: 0;
+}
