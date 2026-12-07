@@ -322,3 +322,16 @@ footer .socialmedia img {
     height: 360px;
     border: 0;
 }
+/* Example 3-column grid (2 offering cards + 1 newsletter form) */
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr; /* or repeat(2, 1fr) for 2 columns */
+  gap: 1.5rem;
+  margin: 2rem 0;
+  align-items: start;
+}
+
+.grid-card img {
+  width: 100%;
+  height: auto;
+}
