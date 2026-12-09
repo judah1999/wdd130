@@ -28,43 +28,54 @@
         <div class="hero">
             <img src="images/main.jpg" alt="Rapids rafting adventure on the river">
             <h1>Experience the Thrill of Rapids Rafting</h1>
-           
         </div>
-        
 
-  
-  <section class="cta-banner">
-    <h2>Ready For Your Next Rafting Adventure?</h2>
-    <p>Join us on Malawi's exciting rivers for guided Rapids rafting, scenic floats, and overnight river camps!.</p>
-    <a href="trips.html" class="cta-button">View All Trips</a>
-  </section>
+        <section class="cta-banner">
+            <h2>Ready For Your Next Rafting Adventure?</h2>
+            <p>Join us on Malawi's exciting rivers for guided Rapids rafting, scenic floats, and overnight river camps!</p>
+            <a href="trips.html" class="cta-button">View All Trips</a>
+        </section>
 
-  
-  <section class="home-grid">
-    <div class="grid-card">
-      <img src="images/rafting1.jpg" alt="Group rafting on a river">
-      <h3>Guided By Expert</h3>
-      <p>Experience scenic views with certified local guides and all safety gear included.</p>
-    </div>
+        <section class="home-grid">
+            <div class="grid-card">
+                <img src="images/rafting1.jpg" alt="Group rafting on a river">
+                <h3>Guided By Experts</h3>
+                <p>Experience scenic views with certified local guides and all safety gear included.</p>
+            </div>
 
-    <div class="grid-card">
-      <img src="images/rafting2.jpg" alt="Rafters navigating river rapids">
-      <h3>Weekend Rafting Trips</h3>
-      <p>riverside meals prepared for you.</p>
-    </div>
+            <div class="grid-card">
+                <img src="images/rafting2.jpg" alt="Rafters navigating river rapids">
+                <h3>Weekend Rafting Trips</h3>
+                <p>Enjoy full-day river runs with fresh riverside meals prepared for you.</p>
+            </div>
 
-    <form class="newsletter-form">
-      <h3>Join Our Trips Newsletter</h3>
-      <label for="user-name">Full Name:</label>
-      <input type="text" id="user-name" name="user-name" required>
+            <form class="newsletter-form">
+                <h3>Join Our Trips Newsletter</h3>
 
-      <label for="user-email">Email Address:</label>
-      <input type="email" id="user-email" name="user-email" required>
+                <label for="user-name">Full Name:</label>
+                <input type="text" id="user-name" name="user-name" required>
 
-      <button type="submit">Subscribe</button>
-    </form>
-  </section>
-</main>
+                <label for="user-email">Email Address:</label>
+                <input type="email" id="user-email" name="user-email" required>
+
+                <fieldset>
+                    <legend>Trip Interest</legend>
+                    <label><input type="radio" id="interest-half" name="trip-interest" value="half-day" required> Half-Day Rapids</label>
+                    <label><input type="radio" id="interest-full" name="trip-interest" value="full-day"> Full-Day Adventure</label>
+                    <label><input type="radio" id="interest-camp" name="trip-interest" value="overnight"> Overnight River Camp</label>
+                </fieldset>
+
+                <label for="user-notes">Questions or Special Requests:</label>
+                <textarea id="user-notes" name="user-notes" rows="3"></textarea>
+
+                <label for="newsletter-agree">
+                    <input type="checkbox" id="newsletter-agree" name="newsletter-agree" required> Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
 
     <footer>
         <p>©2026 🌴 Rapids Rafting Company 🌴 Emmanuel Nkhoma</p>
